@@ -1,6 +1,6 @@
 cask "pinrail" do
-  version "0.8.1"
-  sha256 "65faf2e96b63c452ec8ce5aca3c0d4069056b65b0a621f29cd4c04b9fac074ac"
+  version "0.9.0"
+  sha256 "7d477a12ec9c6a8e7b6245865f1ce0d058d323b0c7d1a0e6bd7b7c1666ae0865"
 
   url "https://github.com/forgeplane/pinrail/releases/download/v#{version}/pinrail-app-universal.dmg"
   name "Pinrail"
